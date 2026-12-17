@@ -1,0 +1,6 @@
+1 - criar repositório no GitHub
+2 - abrir terminal no VSCode e rodar 'git init'
+3 - terminal: git add .
+4 - terminal: git commit -m "nome da commit"
+5 - ir no GitHub e copiar e colar os códigos do Push, um por vez.
+6 - Atualizar a página do GitHub, os arquivos irão aparecer no repositório.
