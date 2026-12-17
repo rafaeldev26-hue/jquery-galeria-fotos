@@ -4,3 +4,4 @@
 4 - terminal: git commit -m "nome da commit"
 5 - ir no GitHub e copiar e colar os códigos do Push, um por vez.
 6 - Atualizar a página do GitHub, os arquivos irão aparecer no repositório.
+7 - teste commit
