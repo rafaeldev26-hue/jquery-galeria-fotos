@@ -4,4 +4,8 @@
 4 - terminal: git commit -m "nome da commit"
 5 - ir no GitHub e copiar e colar os códigos do Push, um por vez.
 6 - Atualizar a página do GitHub, os arquivos irão aparecer no repositório.
-7 - teste commit
+7 - Exemplo de alteracao nos arquivos:
+        1 - altera os arquivos e salva
+        2 - terminal: git add .
+        3 - terminal: git commit -m 'nome da commit'
+        4 - terminal: git push -u origin main -> puxa pra branch main    
